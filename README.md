@@ -1,6 +1,6 @@
 # Weiping Yan (闫维平)
 
-Undergraduate in **Computer Science** and **Electrical Engineering** (Double Major) at the **University of Minnesota, Twin Cities** (`College of Science and Engineering`, 2024–2028, Expected).
+Undergraduate in **Computer Science** and **Electrical Engineering** (Double Major) at the **University of Minnesota, Twin Cities** (College of Science and Engineering, 2024–2028, Expected).
 
 - **Website & Publications**: [appleweiping.github.io](https://appleweiping.github.io/) · [CV (PDF)](https://appleweiping.github.io/assets/pdf/Weiping_Yan_CV.pdf)
 - **Open ECE Curriculum**: [EEDIY · Electrical & Computer Engineering Self-Learning Guide](https://appleweiping.github.io/eediy/) ([English](https://appleweiping.github.io/eediy/en/))
